@@ -102,12 +102,23 @@ mvnw spring-boot:run
 │   │   │       └── 📁 addressbook
 │   │   │           │
 │   │   │           ├── 📁 controller
+│   │   │           │   └── 📄 AddressBookController.java
+│   │   │           │
 │   │   │           ├── 📁 dto
+│   │   │           │
 │   │   │           ├── 📁 model
+│   │   │           │   ├── 📄 Contact.java
+│   │   │           │   └── 📄 AddressBook.java
+│   │   │           │
 │   │   │           ├── 📁 repository
+│   │   │           │
 │   │   │           ├── 📁 service
+│   │   │           │   └── 📄 AddressBookService.java
+│   │   │           │
 │   │   │           ├── 📁 storage
+│   │   │           │
 │   │   │           ├── 📁 threads
+│   │   │           │
 │   │   │           ├── 📁 util
 │   │   │           │
 │   │   │           └── 📄 AddressBookApplication.java
@@ -119,8 +130,10 @@ mvnw spring-boot:run
 │       └── 📁 java
 │           └── 📁 com
 │               └── 📁 addressbook
+│                   │
 │                   ├── 📄 AddressBookApplicationTests.java
-│                   └── 📄 ContactTest.java
+│                   ├── 📄 ContactTest.java
+│                   └── 📄 AddressBookServiceTest.java
 │
 ├── ⚙️ pom.xml
 │
@@ -131,7 +144,6 @@ mvnw spring-boot:run
 ├── 🚫 .gitignore
 │
 └── 📘 README.md
-
 ```
 
 ---
