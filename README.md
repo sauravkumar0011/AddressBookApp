@@ -10,3 +10,126 @@
 - Focuses on maintainability, testability, and scalable project structure as the application grows.
 
 ---
+
+### ✅ Implemented Features
+
+> _Features will be added here as Use Cases are implemented._
+
+- 🧩 **UC1 – Create Contact :**
+  - Introduces the core **Contact domain model** representing an individual entry in the Address Book.
+  - Defines essential contact attributes including **first name, last name, address, city, state, zip, phone number, and email**.
+  - Establishes the foundational data structure that all future Address Book operations will manipulate.
+
+  **Purpose**
+  - To define a structured representation of a contact within the Address Book system.
+  - To provide the base entity required for adding, editing, searching, and persisting contact information in later use cases.
+
+  **Implementation**
+  - Implemented a `Contact` model class within the **model layer** of the application.
+  - Encapsulates all contact fields with appropriate constructors and accessor methods.
+  - Added **unit tests (`ContactTest`)** to validate object creation and ensure correctness of stored contact attributes.
+  - Establishes the foundational domain object used by future **service, repository, and controller layers**.
+
+---
+
+### 🧰 Tech Stack
+
+- **Java 17+** — core programming language  
+- **Spring Boot** — application framework and REST API support  
+- **Maven** — build automation and dependency management  
+- **JUnit 5** — unit testing framework supporting TDD workflow  
+- **Mockito** — mocking framework for service layer testing  
+
+---
+
+### ▶️ Build / Run
+
+- Build the project:
+```
+mvnw clean install
+```
+
+- Run tests:
+```
+mvnw test
+```
+
+- Run the Spring Boot application:
+```
+mvnw spring-boot:run
+```
+
+- Or run the application using git bash:
+```
+./mvnw spring-boot:run
+```
+---
+
+### 📂 Project Structure
+
+```
+
+📦 AddressBookApp
+│
+├── 📁 .git
+├── 📁 .mvn
+│
+├── 📁 src
+│   │
+│   ├── 📁 main
+│   │   │
+│   │   ├── 📁 java
+│   │   │   └── 📁 com
+│   │   │       └── 📁 addressbook
+│   │   │           │
+│   │   │           ├── 📁 controller
+│   │   │           ├── 📁 dto
+│   │   │           ├── 📁 model
+│   │   │           ├── 📁 repository
+│   │   │           ├── 📁 service
+│   │   │           ├── 📁 storage
+│   │   │           ├── 📁 threads
+│   │   │           ├── 📁 util
+│   │   │           │
+│   │   │           └── 📄 AddressBookApplication.java
+│   │   │
+│   │   └── 📁 resources
+│   │       └── 📄 application.properties
+│   │
+│   └── 📁 test
+│       └── 📁 java
+│           └── 📁 com
+│               └── 📁 addressbook
+│                   ├── 📄 AddressBookApplicationTests.java
+│                   └── 📄 ContactTest.java
+│
+├── ⚙️ pom.xml
+│
+├── 📄 mvnw
+├── 📄 mvnw.cmd
+│
+├── 📄 .gitattributes
+├── 🚫 .gitignore
+│
+└── 📘 README.md
+
+```
+
+---
+
+### ⚙️ Development Approach
+
+> This project follows an incremental **Test-Driven Development (TDD)** workflow:
+
+- Tests are written first to define expected behaviour.
+- Implementation code is developed to satisfy the tests.
+- Each Use Case introduces new functionality in controlled steps.
+- Existing behaviour is preserved through continuous refactoring.
+- The system evolves through layered architecture using Controller, Service, and Repository separation.
+- Progressive enhancements introduce search, sorting, persistence, multithreading, and database support.
+
+---
+
+<div align="center">
+✨ Incrementally developed using Test-Driven Development and progressive feature expansion.
+</div>
