@@ -166,6 +166,29 @@
 
 ---
 
+- 🧩 **UC9 – View Persons by City or State :**
+  - Introduces the ability to view contacts grouped by city or state across Address Books.
+  - Organizes contacts based on location for easier viewing and analysis.
+
+  **Purpose**
+  - Allow users to see all contacts grouped by their city or state.
+  - Provide a structured way to organize contacts based on location.
+
+  **Implementation**
+  - Implemented grouping logic in `AddressBookService` using Java Streams and `Collectors.groupingBy()`.
+  - Contacts are grouped into a dictionary structure:
+    ```
+    Map<String, List<Contact>>
+    ```
+  - Added REST endpoints in `AddressBookController`:
+    ```
+    GET /addressbooks/view/city
+    GET /addressbooks/view/state
+    ```
+  - Added unit tests to verify grouping functionality, handling of multiple Address Books, and scenarios with empty datasets.
+
+---
+
 ### 🧰 Tech Stack
 
 - **Java 17+** — core programming language  
