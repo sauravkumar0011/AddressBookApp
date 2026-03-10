@@ -404,6 +404,28 @@
 
 ---
 
+- 🧩 **UC20 – Add Contact to Database Using JDBC :**
+  - Enhances the AddressBook system to support inserting new contact records directly into the database using JDBC.
+
+  **Purpose**
+  - Allow the application to persist newly created contacts in the database.
+  - Ensure reliable and secure database insertion with proper transaction handling.
+
+  **Implementation**
+  - Extended `ContactRepository` with an SQL `INSERT` query implemented using JDBC `PreparedStatement`.
+  - Implemented transaction management using `setAutoCommit(false)`, `commit()`, and `rollback()` to ensure database consistency.
+  - Added a service method in `AddressBookService` to handle contact insertion through the repository layer.
+  - Added a REST endpoint in `AddressBookController`:
+  ```
+  POST /addressbooks/db/add-contact
+  ```
+  - Added unit tests to verify successful database insertion and correct interaction with the repository layer.
+
+  **Outcome**
+  - The AddressBook system can now insert new contact records into the database using JDBC with proper transaction management and layered architecture support.
+
+---
+
 ### 🧰 Tech Stack
 
 - **Java 17+** — core programming language  
@@ -494,7 +516,8 @@ mvnw spring-boot:run
 │                   │
 │                   ├── 📄 AddressBookApplicationTests.java
 │                   ├── 📄 ContactTest.java
-│                   └── 📄 AddressBookServiceTest.java
+│                   ├── 📄 AddressBookServiceTest.java
+│                   └── 📄 ContactRepositoryTest.java
 │
 ├── ⚙️ pom.xml
 │
